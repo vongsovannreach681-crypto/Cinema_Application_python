@@ -1,0 +1,11 @@
+[
+    {
+        "ticket_id": 3319,
+        "movie_id": 2,
+        "movie_name": "History",
+        "showtime": "2024-05-19 15:00",
+        "seat": "B1",
+        "price": 20.0,
+        "booking_time": "2026-02-13 20:03:32"
+    }
+]
